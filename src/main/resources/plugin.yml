@@ -1,0 +1,7 @@
+name: ClaimSettlements
+version: "${version}"
+main: dev.example.claimsettlements.ClaimSettlementsPlugin
+api-version: "${apiVersion}"
+description: Keeps GriefPrevention claims out of WorldCore settlements and makes player claims settlements.
+author: Example
+depend: [WorldCore, GriefPrevention]
